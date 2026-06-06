@@ -1,0 +1,25 @@
+{
+  "projeto": "beesy2fa",
+  "descricao": "Aplicacao de autenticacao com segundo fator (2FA/TOTP). Projeto greenfield Beesy para demonstrar fluxo de login seguro com verificacao em duas etapas.",
+  "cenario": "NOVO",
+  "perfil": "nestjs",
+  "referencias": [],
+  "fase_atual": "0",
+  "fase_nome": "Sessao iniciada pelo PMO",
+  "sprint_atual": null,
+  "usuarios_alvo": "A definir",
+  "prazo": null,
+  "ultimo_update": "2026-06-06T16:45:00.000Z",
+  "modulos": [],
+  "proximos_passos": [
+    "Rodar /analista planejar para levantar requisitos de 2FA"
+  ],
+  "features_concluidas": [],
+  "features_pendentes": [],
+  "decisoes_tecnicas": [],
+  "comandos_recentes": ["/pmo project"],
+  "contexto_rapido": "Sessao criada via /pmo project — greenfield NOVO, baseline=max, perfil nestjs (auth/API)",
+  "beesy_version": "4.44.2",
+  "decisions_applied_until": 223,
+  "strategic_context_captured_at": null
+}
